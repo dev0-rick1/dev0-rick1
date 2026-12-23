@@ -2,7 +2,7 @@
 
 Estudante de **Ciência da Computação na Universidade Veiga de Almeida (UVA)**, no Rio de Janeiro, começando o 2º ano em 2027.
 
-Gosto de tecnologia de ponta a ponta, do hardware ao código. **TI é onde tenho mais prática:** monto, formato e configuro computadores e ajudo pessoas a resolver problemas de tecnologia. **Programação é o que estou desenvolvendo agora**, com Python, Java e web, junto com a base de redes, estatística e cálculo da faculdade.
+Gosto de tecnologia de ponta a ponta, do hardware ao código. **TI é onde tenho mais prática:** monto, formato e configuro computadores e ajudo pessoas a resolver problemas de tecnologia. Também tenho interesse e experiência prática em **elétrica e eletrônica**, e já abri e consertei videogames. **Programação é o que estou desenvolvendo agora**, com Python, Java e web, junto com a base de redes, estatística e cálculo da faculdade.
 
 🔎 **Aberto a oportunidades de estágio e jovem aprendiz em tecnologia**, seja em TI ou em programação, no formato presencial, híbrido ou remoto.
 
@@ -11,6 +11,8 @@ Gosto de tecnologia de ponta a ponta, do hardware ao código. **TI é onde tenho
 - **Hardware:** montagem de computadores
 - **Sistemas:** formatação e configuração de PCs
 - **Dispositivos:** configuração de celulares e TVs
+- **Eletrônica:** abertura e conserto de videogames
+- **Elétrica:** experiência prática e curso na área
 - **Suporte:** ajuda a pessoas com problemas de tecnologia no dia a dia
 
 ## O que estou aprendendo
