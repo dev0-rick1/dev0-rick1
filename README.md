@@ -2,33 +2,36 @@
 
 Estudante de **Ciência da Computação na Universidade Veiga de Almeida (UVA)**, no Rio de Janeiro, começando o 2º ano em 2027.
 
-Sou a pessoa que a família e os amigos chamam para resolver problemas de tecnologia: monto e formato computadores e configuro PCs, celulares e TVs. Agora quero levar essa prática para o ambiente profissional, enquanto desenvolvo minha base em programação.
+Gosto de tecnologia de ponta a ponta, do hardware ao código. **TI é onde tenho mais prática:** monto, formato e configuro computadores e ajudo pessoas a resolver problemas de tecnologia. **Programação é o que estou desenvolvendo agora**, com Python, Java e web, junto com a base de redes, estatística e cálculo da faculdade.
 
-🔎 **Busco estágio ou vaga de jovem aprendiz em TI**, em formato presencial, híbrido ou remoto. Também tenho interesse em estágios de programação voltados para quem está aprendendo.
+🔎 **Aberto a oportunidades de estágio e jovem aprendiz em tecnologia**, seja em TI ou em programação, no formato presencial, híbrido ou remoto.
 
-## O que eu sei fazer
+## Onde tenho mais prática
 
-- **Computadores:** montagem, formatação e configuração
+- **Hardware:** montagem de computadores
+- **Sistemas:** formatação e configuração de PCs
 - **Dispositivos:** configuração de celulares e TVs
-- **Atendimento:** ajudo pessoas com problemas de tecnologia no dia a dia
-- **Inglês avançado:** ótima compreensão e conversação em prática
+- **Suporte:** ajuda a pessoas com problemas de tecnologia no dia a dia
 
-## O que estou estudando
+## O que estou aprendendo
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-437291?style=for-the-badge)
 
-- Fundamentos de redes de computadores e de TI
-- Primeiros passos em Python, Java e desenvolvimento web
-- Estatística para computação e cálculo de uma variável
+- **Programação:** primeiros passos em Python e Java
+- **Desenvolvimento web:** criação de páginas com HTML
+- **Redes:** fundamentos de redes de computadores
+- **Matemática aplicada:** estatística para computação e cálculo de uma variável
 
 ## Próximos projetos
 
+- [ ] **Site de portfólio:** página pessoal para reunir meus projetos
 - [ ] **Guia de suporte técnico:** passo a passo para montar, formatar e resolver problemas comuns de computador
-- [ ] **Diagnóstico de PC:** programa em Python que verifica disco, memória e conexão com a internet
 - [ ] **Calculadora de sub-redes:** ferramenta em Python que calcula faixas de IP, máscara e hosts
+- [ ] **Analisador de dados:** programa em Python que lê uma planilha e gera estatísticas e gráficos
 
-## Fora da tela
+## Mais sobre mim
 
-Toco guitarra e já tive banda.
+- **Inglês avançado:** ótima compreensão e conversação em prática
+- **Música:** toco guitarra e já tive banda
