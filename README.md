@@ -26,9 +26,12 @@ Gosto de tecnologia de ponta a ponta, do hardware ao código. **TI é onde tenho
 - **Redes:** fundamentos de redes de computadores
 - **Matemática aplicada:** estatística para computação e cálculo de uma variável
 
-## Próximos projetos
+## Projetos
 
-- [ ] **Site de portfólio:** página pessoal para reunir meus projetos
+- [x] **[Site de portfólio](https://dev0-rick1.github.io/):** página pessoal em HTML, CSS e JavaScript, com uma mini calculadora de redes ([ver código](https://github.com/dev0-rick1/dev0-rick1.github.io))
+
+### Próximos
+
 - [ ] **Guia de suporte técnico:** passo a passo para montar, formatar e resolver problemas comuns de computador
 - [ ] **Calculadora de sub-redes:** ferramenta em Python que calcula faixas de IP, máscara e hosts
 - [ ] **Analisador de dados:** programa em Python que lê uma planilha e gera estatísticas e gráficos
