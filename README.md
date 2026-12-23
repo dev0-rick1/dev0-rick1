@@ -12,7 +12,7 @@ Gosto de tecnologia de ponta a ponta, do hardware ao código. **TI é onde tenho
 - **Sistemas:** formatação e configuração de PCs
 - **Dispositivos:** configuração de celulares e TVs
 - **Eletrônica:** abertura e conserto de videogames
-- **Elétrica:** experiência prática e curso na área
+- **Elétrica:** experiência prática e curso de elétrica na MFP (RJ)
 - **Suporte:** ajuda a pessoas com problemas de tecnologia no dia a dia
 
 ## O que estou aprendendo
