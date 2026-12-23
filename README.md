@@ -10,11 +10,11 @@ Procuro estágio ou vaga de jovem aprendiz, em TI ou programação. Pode ser pre
 
 ## Projetos
 
+- [Guia de suporte](https://dev0-rick1.github.io/guia-suporte/), com o passo a passo para montar, formatar e consertar PC ([código](https://github.com/dev0-rick1/guia-suporte))
 - [Site de portfólio](https://dev0-rick1.github.io/), com uma calculadora que mostra quantos aparelhos cabem em uma rede ([código](https://github.com/dev0-rick1/dev0-rick1.github.io))
 
 O que quero fazer depois:
 
-- um guia para montar e formatar PC e resolver os problemas mais comuns
 - uma calculadora de sub-redes em Python
 - um programa em Python que lê uma planilha e monta gráficos
 
