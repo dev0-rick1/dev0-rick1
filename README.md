@@ -11,12 +11,10 @@ Procuro estágio ou vaga de jovem aprendiz, em TI ou programação. Pode ser pre
 ## Projetos
 
 - [Guia de suporte](https://dev0-rick1.github.io/guia-suporte/), com o passo a passo para montar, formatar e consertar PC ([código](https://github.com/dev0-rick1/guia-suporte))
+- [Na medida](https://dev0-rick1.github.io/calculadora-corporal/), uma calculadora de IMC, gordura e calorias que guarda o histórico em um gráfico ([código](https://github.com/dev0-rick1/calculadora-corporal))
 - [Site de portfólio](https://dev0-rick1.github.io/), com uma calculadora que mostra quantos aparelhos cabem em uma rede ([código](https://github.com/dev0-rick1/dev0-rick1.github.io))
 
-O que quero fazer depois:
-
-- uma calculadora de sub-redes em Python
-- um programa em Python que lê uma planilha e monta gráficos
+O próximo que quero fazer é uma calculadora de sub-redes em Python.
 
 ## Fora da tecnologia
 
