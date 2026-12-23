@@ -1,4 +1,4 @@
-# Olá, eu sou Pedro Rickson 👋
+# Olá, eu sou Pedro Rickson 
 
 Estudante de **Ciência da Computação na UVA**, começando o 2º ano em 2027. Tenho base em redes e TI e estou me aprofundando em programação com Python, Java e desenvolvimento web.
 
